@@ -1,6 +1,6 @@
-### Plural-Only Nouns
+### **Plural-Only Nouns**
 
-|  **Word** | **Grammar Rule** |
+| **Word** | **Grammar Rule** |
 | :--- | :--- |
 | **Scissors** | Plural only (never *scissor*) |
 | **Tongs** | Plural only (never *tong* as a standalone noun) |
@@ -12,4 +12,3 @@
 | **Congratulations** | Plural only (as a noun) |
 | **Surroundings** | Plural only |
 | **Proceeds** | Plural only |
-
